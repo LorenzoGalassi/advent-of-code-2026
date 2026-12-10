@@ -1,4 +1,4 @@
 target/
 .DS_Store
 input.txt
-problem.txt
+problem*.txt

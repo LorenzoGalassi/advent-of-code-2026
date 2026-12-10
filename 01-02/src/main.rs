@@ -2,6 +2,8 @@ use std::fs;
 use std::collections::HashSet;
 
 fn main() {
+
+    // PART 1s
     
     let content = fs::read_to_string("./input.txt")
         .expect("Unable to read file");
@@ -25,6 +27,17 @@ fn main() {
     let mut count = 1;
     
     for pair in last_three_touples {
+        count = count * pair.0;
+    }
+
+    println!("{:?}", count); 
+
+    // PART 2
+
+    let first_three_touples = &touples[..3];
+    let mut count = 1;
+    
+    for pair in first_three_touples {
         count = count * pair.0;
     }
 
