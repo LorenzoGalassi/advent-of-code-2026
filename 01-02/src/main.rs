@@ -3,7 +3,7 @@ use std::collections::HashSet;
 
 fn main() {
 
-    // PART 1s
+    // PART 1
     
     let content = fs::read_to_string("./input.txt")
         .expect("Unable to read file");
